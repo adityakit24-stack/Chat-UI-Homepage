@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Anyone Chat UI</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #e5e5e5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .chat-container {
+            width: 360px;
+            height: 600px;
+            background: #fff;
+            border-radius: 15px;
+            display: flex;
+            flex-direction: column;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.2);
+        }
+
+        /* Header */
+        .chat-header {
+            background: #4f46e5;
+            color: #fff;
+            padding: 15px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .chat-header img {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+        }
+
+        .chat-header h3 {
+            font-size: 16px;
+        }
+
+        .chat-header span {
+            font-size: 12px;
+            opacity: 0.8;
+        }
+
+        /* Messages */
+        .chat-messages {
+            flex: 1;
+            padding: 15px;
+            background: #f4f4f4;
+            overflow-y: auto;
+        }
+
+        .message {
+            max-width: 75%;
+            margin-bottom: 12px;
+            padding: 10px 14px;
+            border-radius: 15px;
+            font-size: 14px;
+        }
+
+        .received {
+            background: #e0e0e0;
+            align-self: flex-start;
+            border-bottom-left-radius: 5px;
+        }
+
+        .sent {
+            background: #4f46e5;
+            color: #fff;
+            align-self: flex-end;
+            border-bottom-right-radius: 5px;
+        }
+
+        /* Input */
+        .chat-input {
+            display: flex;
+            padding: 10px;
+            border-top: 1px solid #ddd;
+        }
+
+        .chat-input input {
+            flex: 1;
+            padding: 10px;
+            border-radius: 20px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+
+        .chat-input button {
+            margin-left: 8px;
+            padding: 10px 15px;
+            border: none;
+            background: #4f46e5;
+            color: white;
+            border-radius: 50%;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="chat-container">
+    <!-- Header -->
+    <div class="chat-header">
+        <img src="https://i.pravatar.cc/150?img=3" alt="User">
+        <div>
+            <h3>Aditya</h3>
+            <span>online</span>
+        </div>
+    </div>
+
+    <!-- Messages -->
+    <div class="chat-messages">
+        <div class="message received">Hey!  What are you doing?</div>
+        <div class="message sent">Reading Books  What about you?</div>
+        <div class="message received">Playing Gmaes Bye!!</div>
+        <div class="message sent">Bye!</div>
+    </div>
+
+    <!-- Input -->
+    <div class="chat-input">
+        <input type="text" placeholder="Type a message...">
+        <button>➤</button>
+    </div>
+</div>
+
+</body>
+</html>
